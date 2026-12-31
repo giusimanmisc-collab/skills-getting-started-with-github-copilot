@@ -73,6 +73,76 @@ section h3 {
 .activity-card p {
   margin-bottom: 8px;
 }
+git add src/app.py src/static/app.js src/static/styles.css
+git commit -m "Add participant management to activity cards"
+git push origin accelerate-with-copilot
+.participants-section {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #dfe3eb;
+}
+
+.participants-section h5 {
+  margin-bottom: 8px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.participants-list {
+  padding-left: 0;
+  list-style: none;
+  color: #444;
+}
+
+.participants-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 0;
+}
+
+.participant-email {
+  overflow-wrap: anywhere;
+}
+
+.remove-participant {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 6px;
+  background-color: transparent;
+  color: #b42318;
+}
+
+.remove-participant:hover {
+  background-color: #ffebee;
+}
+
+.remove-participant:focus-visible {
+  outline: 2px solid #1a237e;
+  outline-offset: 2px;
+}
+
+.remove-participant:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.remove-participant svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.participants-empty {
+  color: #666;
+  font-size: 0.9rem;
+  font-style: italic;
+}
 
 .form-group {
   margin-bottom: 15px;
